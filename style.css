@@ -1,0 +1,104 @@
+/* ---------- Window Background ---------- */
+#window {
+    background-image: -gtk-gradient(linear, left top, right bottom,
+                                    from(#1a1a1a), to(#0d0d0d));
+    color: #e0e0e0;
+}
+
+/* ---------- Title Bar ---------- */
+#title_bar {
+    background-color: #330000;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 1px solid #444;
+}
+
+/* ---------- Boxes ---------- */
+#status_box,
+#history_box,
+#settings_box {
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #333;
+    color: #e0e0e0;
+}
+
+/* ---------- Labels ---------- */
+label {
+    color: #e0e0e0;
+    background-color: transparent;
+}
+
+/* Specific labels */
+#label_status { color: #44ff88; font-weight: bold; }
+#label_rate { color: #44ccee; font-style: italic; }
+#label_time { color: #ff0000; } /* orange replaced by red */
+
+/* ---------- Progress Bar ---------- */
+#progress_bar {
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    padding: 2px;
+}
+
+#progress_bar progress {
+    background-image: -gtk-gradient(linear, left top, right top,
+                                    from(#1ecb2f), to(#a8ffb3));
+    border-radius: 10px;
+}
+
+/* ---------- Buttons ---------- */
+#pause_button,
+#close_button {
+    background-color: #330000;
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: bold;
+    border: 1px solid #550000;
+    transition: all 0.2s ease;
+}
+
+/* start_button ka background initially red */
+#start_button {
+    background-color: #ff0000; /* initially red */
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: bold;
+    border: 1px solid #550000;
+    transition: all 0.2s ease;
+}
+
+/* On hover or focus */
+#pause_button:hover, #pause_button:active,
+#close_button:hover, #close_button:active,
+#start_button:hover, #start_button:active {
+    background-image: -gtk-gradient(linear, left top, right top,
+                                    from(#005522), to(#00cc66)); /* green gradient */
+    border-color: #009944;
+    color: #ffffff;
+}
+
+/* ---------- SpinButton Arrows (increment/decrement buttons) red color ---------- */
+spinbutton button {
+    color: #ff0000;           /* Text color */
+    border-color: #ff0000;    /* Border color */
+    background-color: transparent;
+}
+
+spinbutton button:active,
+spinbutton button:hover {
+    background-color: #330000;
+    border-color: #ff0000;
+    color: #ff0000;
+}
+
+spinbutton button arrow {
+    color: #ff0000;
+    border-color: #ff0000;
+}
+
