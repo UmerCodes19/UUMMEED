@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="docs/assets/uummeed-logo.png" width="120" alt="UUMMEED Logo" />
+
   <h1>UUMMEED</h1>
 
   **A lightweight Python GTK 3 desktop download manager featuring multi-threaded chunked downloads, a Glade UI, and local download history.**
@@ -18,6 +20,10 @@
 ## How It Works
 
 **UUMMEED** (`ummeed-5.py`) is a GTK 3 desktop utility styled with `style.css` and laid out with `UUMMEED-5.glade`.
+
+<div align="center">
+  <img src="docs/assets/uummeed-preview.png" alt="UUMMEED Preview" width="800" />
+</div>
 
 - **Multi-Threaded Downloads (`DownloadThread`, `Downloader`):** Splits files into byte-range chunks over `requests` and tracks per-thread progress.
 - **Download Simulator (`DownloadSimulator`):** Built-in simulation mode for testing progress UI behavior without live network transfers.
